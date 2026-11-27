@@ -1,0 +1,277 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book an appointment with THARWA TRADING OPC for product inquiries and government supply requirements.">
+    <title>Book an Appointment | THARWA TRADING OPC</title>
+    <link rel="stylesheet" href="css/style.css?v=home-about">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+    <nav class="navbar container">
+       
+        <a href="index.html" class="logo">
+            <img src="assets/images/logo.png" alt="THARWA Trading OPC Logo">
+            <div>
+                <h2>THARWA <span>TRADING OPC</span></h2>
+                <small>QUALITY. SERVICE. TRUST.</small>
+            </div>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu">Menu</button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="faq.html">FAQs</a></li>
+            <li><a href="legal-documents.html">Credentials</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li>
+                <a href="appointment.html" class="nav-button active">
+                    Book an Appointment
+                </a>
+            </li>
+        </ul>
+
+    </nav>
+</header>
+
+    <!-- PAGE HERO -->
+    <section class="appointment-hero">
+        <div class="container">
+            <span class="appointment-label">LET'S WORK TOGETHER</span>
+            <h1>Book an Appointment</h1>
+            <p>
+                Schedule a consultation with our team. Tell us about your
+                requirements and preferred schedule.
+            </p>
+        </div>
+    </section>
+
+    <!-- APPOINTMENT SECTION -->
+    <main class="container appointment-layout">
+
+        <!-- INFORMATION -->
+        <div class="appointment-information">
+
+            <h2>Let's Discuss Your Requirements</h2>
+
+            <p>For vehicle procurement, barangay patrol packages, or livelihood food carts described in our brochure, contact our team to confirm current options.</p>
+
+            <div class="appointment-info-card">
+                <div class="appointment-info-icon">TEL</div>
+                <div>
+                    <h3>Call Us</h3>
+                    <p>0954 341 2497</p>
+                </div>
+            </div>
+
+            <div class="appointment-info-card">
+                <div class="appointment-info-icon">EMAIL</div>
+                <div>
+                    <h3>Email Us</h3>
+                    <p><a href="mailto:nathanielpadillo9@gmail.com">nathanielpadillo9@gmail.com</a></p>
+                </div>
+            </div>
+
+            <div class="appointment-info-card">
+                <div class="appointment-info-icon">OFFICE</div>
+                <div>
+                    <h3>Our Location</h3>
+                    <p>Purok Gemelina, Cogon, City of Digos, Davao del Sur, Philippines. Contact us to confirm the current office location before visiting.</p>
+                </div>
+            </div>
+
+            <div class="appointment-reminder">
+                <h3>Before You Book</h3>
+                <ul>
+                    <li>Provide accurate contact information.</li>
+                    <li>Choose your preferred appointment schedule.</li>
+                    <li>Describe your product or project requirements.</li>
+                    <li>Wait for confirmation from our team.</li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- FORM -->
+        <div class="appointment-form-wrapper">
+
+            <div class="appointment-form-heading">
+                <h2>Appointment Request Form</h2>
+                <p>Fill out the information below.</p>
+            </div>
+
+            <form id="appointmentForm" class="appointment-form" method="post" action="api/submit-appointment.php">
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="fullName">Full Name *</label>
+                        <input
+                            type="text"
+                            id="fullName"
+                            name="fullName"
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="organization">Organization / Agency</label>
+                        <input
+                            type="text"
+                            id="organization"
+                            name="organization"
+                            placeholder="Enter your organization"
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="example@email.com"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Contact Number *</label>
+                        <input
+                            type="tel"
+                            id="phone"
+                            name="phone"
+                            placeholder="09XXXXXXXXX"
+                            required
+                        >
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="productCategory">Product Category *</label>
+
+                    <select id="productCategory" name="productCategory" required>
+                        <option value="">Select a category</option>
+                        <option value="Motor Vehicles">Motor Vehicles</option>
+                        <option value="Livelihood Equipment">Livelihood Equipment</option>
+                        <option value="Furniture">Office Furniture</option>
+                        <option value="Technology and Security">Technology and Security</option>
+                        <option value="Printing Equipment and Supplies">Printing Equipment and Supplies</option>
+                        <option value="Solar Lighting">Solar Lighting</option>
+                        <option value="Other Requirements">Other Requirements</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="productName">Specific Product / Service</label>
+                    <input
+                        type="text"
+                        id="productName"
+                        name="productName"
+                        placeholder="Enter product or service"
+                    >
+                </div>
+
+                <div class="form-row">
+
+                    <div class="form-group">
+                        <label for="appointmentDate">Preferred Date *</label>
+                        <input
+                            type="date"
+                            id="appointmentDate"
+                            name="appointmentDate"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="appointmentTime">Preferred Time (Philippine time) *</label>
+                        <select id="appointmentTime" name="appointmentTime" required>
+                            <option value="">Select preferred time</option>
+                            <option value="09:00 AM">09:00 AM</option>
+                            <option value="10:00 AM">10:00 AM</option>
+                            <option value="11:00 AM">11:00 AM</option>
+                            <option value="01:00 PM">01:00 PM</option>
+                            <option value="02:00 PM">02:00 PM</option>
+                            <option value="03:00 PM">03:00 PM</option>
+                            <option value="04:00 PM">04:00 PM</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="form-group">
+                    <label for="meetingType">Preferred Meeting Method *</label>
+                    <select id="meetingType" name="meetingType" required>
+                        <option value="">Select meeting method</option>
+                        <option value="Office Visit">Office Visit</option>
+                        <option value="Phone Call">Phone Call</option>
+                        <option value="Online Meeting">Online Meeting</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="requirements">Additional Requirements / Message</label>
+                    <textarea
+                        id="requirements"
+                        name="requirements"
+                        rows="5"
+                        placeholder="Tell us more about your project, quantity requirements, or inquiries..."
+                    ></textarea>
+                </div>
+
+                <div class="form-consent">
+                    <input type="checkbox" id="appointmentConsent" name="consent" value="true" required>
+                    <label for="appointmentConsent">
+                        I agree to the <a href="terms.html">Terms and Conditions</a> and consent to THARWA TRADING OPC using my information to process and respond to this appointment request, as described in the <a href="privacy-policy.html">Privacy Policy</a>.
+                    </label>
+                </div>
+
+                <button type="submit" class="btn btn-primary appointment-submit">
+                    Submit Appointment Request
+                </button>
+
+                <p id="appointmentMessage" class="form-message" aria-live="polite"></p>
+
+                <p class="form-disclaimer">
+                    Submitting this form does not automatically confirm
+                    your appointment. Our team must contact you to confirm
+                    the schedule.
+                </p>
+
+            </form>
+
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-bottom">
+            <p>
+                &copy; <span id="currentYear"></span>
+                THARWA TRADING OPC. All Rights Reserved.
+            </p>
+            <p>Quality. Service. Trust.</p>
+        </div>
+    <nav class="policy-links" aria-label="Policies"><a href="privacy-policy.html">Privacy Policy</a><a href="terms.html">Terms and Conditions</a><a href="refund-policy.html">Refund Policy</a><a href="cookies-policy.html">Cookies Policy</a></nav></footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/appointment.js"></script>
+
+</body>
+</html>
